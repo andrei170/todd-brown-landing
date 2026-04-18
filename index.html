@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Todd Brown - E5 Acquisition Accelerator</title>
+<meta name="description" content="The 5-stage framework Todd Brown has used to engineer high-conversion acquisition campaigns for 18 years. Apply for E5 Acquisition Accelerator.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#07090e;--bg-2:#0d1119;--surface:#121826;--line:rgba(255,255,255,.07);
+--text:#eef2f8;--muted:#8891a3;--accent:#c8442c;--accent-2:#e56a47;--amber:#d4a45a;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.65;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:48px 48px;pointer-events:none;z-index:0}
+body::after{content:'';position:fixed;top:-20%;left:50%;transform:translateX(-50%);width:80%;height:60%;background:radial-gradient(circle,rgba(200,68,44,.06) 0%,transparent 60%);pointer-events:none;z-index:0}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+nav{padding:26px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,9,14,.94);backdrop-filter:blur(14px);z-index:100}
+.nav-inner{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'Fraunces',serif;font-weight:800;font-size:24px;letter-spacing:-.02em}
+.logo span{color:var(--accent-2)}
+.nav-cta{padding:10px 22px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid var(--accent-2)}
+.nav-cta:hover{background:var(--accent-2)}
+section{padding:100px 0;position:relative}
+.eyebrow{display:inline-block;padding:6px 14px;background:rgba(200,68,44,.1);border:1px solid rgba(200,68,44,.3);border-radius:4px;font-size:11px;font-weight:700;color:var(--accent-2);letter-spacing:.2em;text-transform:uppercase;margin-bottom:24px}
+h1{font-family:'Fraunces',serif;font-size:clamp(42px,6vw,76px);font-weight:700;line-height:1.04;letter-spacing:-.02em;margin-bottom:24px}
+h1 em{font-style:italic;color:var(--accent-2)}
+h2{font-family:'Fraunces',serif;font-size:clamp(32px,4vw,50px);font-weight:700;line-height:1.12;letter-spacing:-.015em;margin-bottom:20px}
+h3{font-size:21px;font-weight:700;margin-bottom:14px;letter-spacing:-.01em}
+p{color:var(--muted);font-size:17px;max-width:680px}
+.hero{padding-top:80px;text-align:center}
+.hero p{font-size:20px;margin:0 auto 40px;max-width:760px}
+.cta-primary{display:inline-block;padding:18px 38px;background:var(--accent);color:#fff;text-decoration:none;border-radius:6px;font-weight:700;font-size:15px;border:1px solid var(--accent-2);letter-spacing:.02em;box-shadow:0 10px 36px rgba(200,68,44,.25);transition:.2s}
+.cta-primary:hover{transform:translateY(-2px);background:var(--accent-2)}
+.vsl-box{max-width:940px;margin:56px auto;aspect-ratio:16/9;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;position:relative}
+.vsl-box::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(200,68,44,.08) 0%,transparent 60%)}
+.play-btn{width:92px;height:92px;border-radius:50%;background:rgba(200,68,44,.15);border:2px solid var(--accent);display:flex;align-items:center;justify-content:center;z-index:1}
+.play-btn svg{width:34px;height:34px;fill:var(--accent-2);margin-left:5px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin:80px 0 0;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-num{font-family:'Fraunces',serif;font-size:44px;font-weight:700;color:var(--accent-2);letter-spacing:-.02em}
+.stat-label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em;margin-top:8px}
+.problem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+.pillar-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:50px}
+.card{padding:32px;background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:12px;transition:.3s}
+.card:hover{border-color:rgba(200,68,44,.4);transform:translateY(-3px)}
+.card-num{font-family:'Fraunces',serif;font-size:13px;color:var(--accent-2);font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+.card h3{color:var(--text)}
+.card p{font-size:14px}
+.pillar-grid .card{padding:24px 18px}
+.pillar-grid .card h3{font-size:17px}
+.divider{height:1px;background:linear-gradient(90deg,transparent 0%,var(--line) 50%,transparent 100%)}
+.lead-capture{background:linear-gradient(135deg,rgba(200,68,44,.08) 0%,rgba(212,164,90,.04) 100%);border:1px solid rgba(200,68,44,.22);border-radius:16px;padding:66px 56px;text-align:center;margin:80px 0}
+.lead-capture h2{max-width:640px;margin:0 auto 20px}
+.form-row{display:flex;gap:12px;max-width:520px;margin:36px auto 0}
+.form-row input{flex:1;padding:16px 22px;background:var(--bg);border:1px solid var(--line);border-radius:6px;color:var(--text);font-size:15px;font-family:inherit}
+.form-row input:focus{outline:none;border-color:var(--accent)}
+.form-row button{padding:16px 30px;background:var(--accent);color:#fff;border:1px solid var(--accent-2);border-radius:6px;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.proof-quote{background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-left:3px solid var(--accent);padding:36px 40px;border-radius:8px;margin-top:30px}
+.proof-quote p{font-family:'Fraunces',serif;font-size:19px;color:var(--text);font-style:italic;line-height:1.5;max-width:none}
+.proof-attr{color:var(--muted);font-size:14px;margin-top:14px;font-style:normal;font-family:'Inter',sans-serif}
+.proof-stack{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:40px}
+.testimonial-img{aspect-ratio:16/10;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;letter-spacing:.1em}
+.offer-box{background:linear-gradient(135deg,#0a0e18 0%,#151b2a 100%);border:1px solid rgba(200,68,44,.22);border-radius:16px;padding:56px;margin-top:40px}
+.offer-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.offer-price{font-family:'Fraunces',serif;font-size:44px;font-weight:700;color:var(--accent-2);letter-spacing:-.02em}
+.offer-price small{font-family:'Inter',sans-serif;font-size:18px;color:var(--muted);font-weight:500;letter-spacing:.01em}
+.feature-list{list-style:none;margin-top:22px}
+.feature-list li{padding:10px 0;color:var(--text);display:flex;align-items:flex-start;gap:12px;font-size:15px}
+.feature-list li::before{content:'▸';color:var(--accent-2);font-weight:700;flex-shrink:0}
+.bio{display:grid;grid-template-columns:1fr 1.5fr;gap:60px;align-items:center}
+.bio-img{aspect-ratio:4/5;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;letter-spacing:.1em}
+.faq-item{border-bottom:1px solid var(--line);padding:24px 0;cursor:pointer}
+.faq-q{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:18px;color:var(--text)}
+.faq-plus{width:24px;height:24px;position:relative;flex-shrink:0}
+.faq-plus::before,.faq-plus::after{content:'';position:absolute;background:var(--accent-2);top:50%;left:50%;transition:.3s}
+.faq-plus::before{width:14px;height:2px;transform:translate(-50%,-50%)}
+.faq-plus::after{width:2px;height:14px;transform:translate(-50%,-50%)}
+.faq-item.open .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-a{max-height:0;overflow:hidden;transition:.3s}
+.faq-item.open .faq-a{max-height:300px;padding-top:14px}
+.footer{padding:60px 0;border-top:1px solid var(--line);text-align:center}
+.footer p{margin:0 auto;font-size:14px}
+@media(max-width:768px){
+.problem-grid,.pillar-grid,.stats,.proof-stack{grid-template-columns:1fr}
+.offer-grid,.bio{grid-template-columns:1fr}
+.lead-capture,.offer-box{padding:40px 24px}
+.form-row{flex-direction:column}
+section{padding:70px 0}
+.stats{gap:20px}
+}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+<nav>
+<div class="container nav-inner">
+<div class="logo">TODD <span>BROWN</span></div>
+<a href="#apply" class="nav-cta">Apply For E5AA</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow reveal">E5 ACQUISITION ACCELERATOR</div>
+<h1 class="reveal">Most Marketers Design Funnels.<br>A Few <em>Engineer</em> Them.</h1>
+<p class="reveal">18 years. 847 audited funnels. The 5-stage framework that moves cold traffic from stranger to evangelist with diagnostic precision at every step. Apply for the next E5AA cohort.</p>
+<div class="vsl-box reveal">
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<a href="#apply" class="cta-primary reveal">Apply For E5AA →</a>
+<div class="stats reveal">
+<div><div class="stat-num">18</div><div class="stat-label">Years Engineering Funnels</div></div>
+<div><div class="stat-num">847</div><div class="stat-label">Funnels Audited</div></div>
+<div><div class="stat-num">7-Fig</div><div class="stat-label">Alumni Revenue</div></div>
+<div><div class="stat-num">5</div><div class="stat-label">Stage Framework</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE PROBLEM</div>
+<h2 class="reveal">78% Of Broken Funnels<br>Break In The Same Spot</h2>
+<p class="reveal" style="font-size:18px">And it is almost never the landing page, the ad, or the copy. The break sits in a stage most marketers do not know exists.</p>
+<div class="problem-grid">
+<div class="card reveal"><div class="card-num">BREAK 01</div><h3>No Engineered Stage Path</h3><p>Operators treat funnels as four assets sitting next to each other instead of one engineered 5-stage sequence. Conversion ceilings at 2-3%.</p></div>
+<div class="card reveal"><div class="card-num">BREAK 02</div><h3>Pitching Before Educating</h3><p>Prospects meet the offer before they meet a new mechanism. The sales page inherits a cold buyer instead of a pre-sold one.</p></div>
+<div class="card reveal"><div class="card-num">BREAK 03</div><h3>No Ascension Engineering</h3><p>Front-end buyers never make the second purchase. 80% of the revenue on the table stays on the table.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE FRAMEWORK</div>
+<h2 class="reveal">The E5 Method.<br>Five Stages. In Order.</h2>
+<p class="reveal" style="font-size:17px">Each stage has a specific conversion target and a specific diagnostic when the number falls below it. That is what separates an engineered funnel from a designed one.</p>
+<div class="pillar-grid">
+<div class="card reveal"><div class="card-num">STAGE 1</div><h3>Entry</h3><p>The Big Idea that earns the first 47 seconds of attention.</p></div>
+<div class="card reveal"><div class="card-num">STAGE 2</div><h3>Engage</h3><p>Mirror the Dominant Resident Emotion with more precision than anyone else in the prospect's life.</p></div>
+<div class="card reveal"><div class="card-num">STAGE 3</div><h3>Educate</h3><p>Teach a new mechanism. Change the way the prospect sees the problem before you pitch.</p></div>
+<div class="card reveal"><div class="card-num">STAGE 4</div><h3>Elevate</h3><p>Engineer the ascension from first purchase to the second, third, and fourth.</p></div>
+<div class="card reveal"><div class="card-num">STAGE 5</div><h3>Engender</h3><p>Produce the psychological imprint that turns buyers into unpaid evangelists.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="lead-capture reveal">
+<div class="eyebrow">FREE TRAINING</div>
+<h2>The 5-Stage Framework Masterclass</h2>
+<p style="margin:0 auto">A complete breakdown of the five stages, the conversion target for each, and the diagnostic that tells you exactly which stage is breaking your funnel. 22 minutes. No pitch wall.</p>
+<form class="form-row" onsubmit="event.preventDefault();alert('Check your inbox - training sent.')">
+<input type="email" placeholder="Enter your email" required>
+<button type="submit">Get Access →</button>
+</form>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">WHAT OPERATORS SAY</div>
+<h2 class="reveal">Alumni Voices</h2>
+<div class="proof-stack">
+<div class="proof-quote reveal">
+<p>"I went from a struggling wanna-be entrepreneur to a bonafide marketer with confidence in my abilities, because of Todd. Now running a 7-figure marketing agency. Living in Miami. Bought the car I said I would buy one day."</p>
+<div class="proof-attr">E5 Alumni, Agency Owner</div>
+</div>
+<div class="proof-quote reveal">
+<p>"I had read every book. I had bought every course. E5 was the first program where the framework actually held together as a framework. My cold traffic conversion went from 2.8% to 9.4% inside a single cohort."</p>
+<div class="proof-attr">E5 Alumni, Course Creator</div>
+</div>
+<div class="testimonial-img reveal">[Alumni result screenshot placeholder]</div>
+<div class="testimonial-img reveal">[Alumni result screenshot placeholder]</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="apply">
+<div class="container">
+<div class="eyebrow reveal">THE PROGRAM</div>
+<h2 class="reveal">E5 Acquisition Accelerator</h2>
+<div class="offer-box reveal">
+<div class="offer-grid">
+<div>
+<div class="offer-price">Application<small>&nbsp;only · Payment plans available</small></div>
+<p style="margin-top:16px">10 weeks. Two intro weeks plus eight core coaching weeks. Enrollment is limited to operators already running revenue who want to rebuild acquisition as an engineered system. Investment is discussed on the qualification call.</p>
+<ul class="feature-list">
+<li>Eight core modules (Big Idea, Dominant Resident Emotion, Educate, Mechanism, Sales Architecture, Elevate, Engender, Diagnostic Pass)</li>
+<li>Weekly live group coaching directly with Todd</li>
+<li>Weekly 1-on-1 calls with an assigned E5 instructor</li>
+<li>Weekly peer "Get It Done" working sessions</li>
+<li>Full diagnostic pass on your specific funnel</li>
+<li>Post-graduation auto-enrollment in Growth & Scale at alumni rate</li>
+<li>Lifetime alumni pricing lock</li>
+</ul>
+</div>
+<div>
+<div style="background:rgba(200,68,44,.08);border:1px solid rgba(200,68,44,.22);border-radius:12px;padding:30px;text-align:center">
+<div class="eyebrow">WHO IT IS FOR</div>
+<h3 style="margin-bottom:12px">Operators At $100K+</h3>
+<p style="margin:0 auto 24px;font-size:14px">Already generating revenue. Hit a ceiling on acquisition. Want the engineered rebuild, not another course folder.</p>
+<a href="#" class="cta-primary" style="width:100%">Apply Now →</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="bio">
+<div class="bio-img reveal">[Todd's headshot]</div>
+<div class="reveal">
+<div class="eyebrow">ABOUT TODD</div>
+<h2>18 Years. One Framework.</h2>
+<p style="font-size:17px;margin-top:20px">Began marketing online in 2003. Spent seven years at Strategic Profits with Rich Schefren. Served on the faculty of Jeff Walker's Product Launch Manager Training. Today teaches operators, agency owners, and established course creators the engineering approach to acquisition through E5 Acquisition Accelerator and Top One Mastermind.</p>
+<p style="margin-top:16px">Based in West Palm Beach, Florida. 1-day consulting available at $12,500. E5 Method is used across 30+ industries and has produced dozens of 7-figure alumni.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container" style="max-width:820px">
+<div class="eyebrow reveal">FAQ</div>
+<h2 class="reveal">Common Questions</h2>
+<div style="margin-top:40px">
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Is this a course or a coaching program?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Coaching program. The eight modules give you the framework, the weekly group calls with Todd apply it to your specific business, and the weekly 1-on-1 calls with your assigned E5 instructor drive the build forward.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>What revenue level should I be at before applying?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>$100K/year minimum in most cases. The framework works pre-revenue, but the coaching is calibrated for operators who already have an audience, an offer, and enough traffic to run diagnostics against.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>What is the time commitment?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Plan for 6-8 hours per week across live calls, 1-on-1 sessions, and module work. Cohorts run 10 weeks total.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Does E5 work for agencies, course creators, SaaS, physical products?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Yes across all of them. The framework is industry-agnostic because the stages describe buyer psychology, not tactics. Alumni come from agencies, courses, coaching, SaaS, physical products, and professional services.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Who is this NOT for?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Operators looking for hacks, shortcuts, or copy-paste templates. E5 is an engineering framework that requires operator thinking. If you want another checklist, this will frustrate you.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="text-align:center">
+<div class="container">
+<h2 class="reveal">Your Funnel, Engineered Properly</h2>
+<p class="reveal" style="margin:20px auto 40px">Applications reviewed within 48 hours. Qualified applicants get a call scheduled with an E5 instructor.</p>
+<a href="#apply" class="cta-primary reveal">Apply Now →</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<p>© 2026 Todd Brown · Marketing Funnel Automation · All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script>
+</body>
+</html>
